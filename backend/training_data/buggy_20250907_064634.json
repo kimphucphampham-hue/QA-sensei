@@ -1,0 +1,65 @@
+{
+  "actions": [
+    {
+      "type": "CLICK",
+      "targetId": "",
+      "targetTag": "BUTTON",
+      "targetText": "アカウント追加",
+      "targetLabel": null,
+      "key": null,
+      "timestamp": "2025-09-06T23:46:28.455Z",
+      "responseTime": null
+    },
+    {
+      "type": "CLICK",
+      "targetId": "",
+      "targetTag": null,
+      "targetText": null,
+      "targetLabel": null,
+      "key": null,
+      "timestamp": "2025-09-06T23:46:28.956Z",
+      "responseTime": 501.0
+    },
+    {
+      "type": "CLICK",
+      "targetId": ":rd:-form-item",
+      "targetTag": "INPUT",
+      "targetText": "",
+      "targetLabel": "アカウント追加するメールアドレス *",
+      "key": null,
+      "timestamp": "2025-09-06T23:46:29.255Z",
+      "responseTime": null
+    },
+    {
+      "type": "CLICK",
+      "targetId": ":rd:-form-item",
+      "targetTag": null,
+      "targetText": null,
+      "targetLabel": null,
+      "key": null,
+      "timestamp": "2025-09-06T23:46:29.756Z",
+      "responseTime": 501.2000000476837
+    },
+    {
+      "type": "CLICK",
+      "targetId": "",
+      "targetTag": "DIV",
+      "targetText": "アカウント追加",
+      "targetLabel": null,
+      "key": null,
+      "timestamp": "2025-09-06T23:46:29.789Z",
+      "responseTime": null
+    },
+    {
+      "type": "CLICK",
+      "targetId": "",
+      "targetTag": null,
+      "targetText": null,
+      "targetLabel": null,
+      "key": null,
+      "timestamp": "2025-09-06T23:46:30.290Z",
+      "responseTime": 501.2999999523163
+    }
+  ],
+  "label": "buggy"
+}

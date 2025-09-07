@@ -1,0 +1,105 @@
+{
+  "actions": [
+    {
+      "type": "CLICK",
+      "targetId": "",
+      "targetTag": "A",
+      "targetText": "アカウント管理",
+      "targetLabel": null,
+      "key": null,
+      "timestamp": "2025-09-06T23:41:29.074Z",
+      "responseTime": null
+    },
+    {
+      "type": "CLICK",
+      "targetId": "",
+      "targetTag": null,
+      "targetText": null,
+      "targetLabel": null,
+      "key": null,
+      "timestamp": "2025-09-06T23:41:29.575Z",
+      "responseTime": 500.2000000476837
+    },
+    {
+      "type": "CLICK",
+      "targetId": "",
+      "targetTag": "BUTTON",
+      "targetText": "アカウント追加",
+      "targetLabel": null,
+      "key": null,
+      "timestamp": "2025-09-06T23:41:30.774Z",
+      "responseTime": null
+    },
+    {
+      "type": "CLICK",
+      "targetId": "",
+      "targetTag": null,
+      "targetText": null,
+      "targetLabel": null,
+      "key": null,
+      "timestamp": "2025-09-06T23:41:31.275Z",
+      "responseTime": 501.2000000476837
+    },
+    {
+      "type": "CLICK",
+      "targetId": ":r3r:-form-item",
+      "targetTag": "INPUT",
+      "targetText": "",
+      "targetLabel": "アカウント追加するメールアドレス *",
+      "key": null,
+      "timestamp": "2025-09-06T23:41:31.524Z",
+      "responseTime": null
+    },
+    {
+      "type": "CLICK",
+      "targetId": ":r3r:-form-item",
+      "targetTag": null,
+      "targetText": null,
+      "targetLabel": null,
+      "key": null,
+      "timestamp": "2025-09-06T23:41:32.025Z",
+      "responseTime": 501.0
+    },
+    {
+      "type": "CLICK",
+      "targetId": "",
+      "targetTag": "DIV",
+      "targetText": "精算明細書の閲覧を許可する",
+      "targetLabel": null,
+      "key": null,
+      "timestamp": "2025-09-06T23:41:32.575Z",
+      "responseTime": null
+    },
+    {
+      "type": "CLICK",
+      "targetId": "",
+      "targetTag": null,
+      "targetText": null,
+      "targetLabel": null,
+      "key": null,
+      "timestamp": "2025-09-06T23:41:33.076Z",
+      "responseTime": 501.60000002384186
+    },
+    {
+      "type": "CLICK",
+      "targetId": ":r3r:-form-item-message",
+      "targetTag": "P",
+      "targetText": "アカウント追加するメールアドレスを入力してください。",
+      "targetLabel": null,
+      "key": null,
+      "timestamp": "2025-09-06T23:41:33.475Z",
+      "responseTime": null
+    },
+    {
+      "type": "CLICK",
+      "targetId": ":r3r:-form-item-message",
+      "targetTag": null,
+      "targetText": null,
+      "targetLabel": null,
+      "key": null,
+      "timestamp": "2025-09-06T23:41:33.976Z",
+      "responseTime": 500.89999997615814
+    }
+  ],
+  "label": "buggy"
+}

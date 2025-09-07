@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QA Sensei</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="header">
+        <img src="icon48.png" alt="icon">
+        <h1>QA Sensei</h1>
+    </div>
+    <div class="status">
+        <p>Status: <span id="status-text">Stopped</span></p>
+    </div>
+    <div class="actions">
+        <button id="start-btn">Start Recording</button>
+        <button id="stop-btn">Stop Recording</button>
+        <button id="export-btn">Export Session</button>
+        <button id="mark-buggy-btn">Mark as Buggy & Save</button>
+    </div>
+
+    <div class="suggestions">
+        <h2>AI Suggestions</h2>
+        <ul id="suggestions-list">
+            <li>No suggestions yet.</li>
+        </ul>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>

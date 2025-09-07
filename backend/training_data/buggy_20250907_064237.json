@@ -1,0 +1,25 @@
+{
+  "actions": [
+    {
+      "type": "CLICK",
+      "targetId": "react-select-3-placeholder",
+      "targetTag": "DIV",
+      "targetText": "選択してください",
+      "targetLabel": null,
+      "key": null,
+      "timestamp": "2025-09-06T23:42:23.496Z",
+      "responseTime": null
+    },
+    {
+      "type": "CLICK",
+      "targetId": "react-select-3-placeholder",
+      "targetTag": null,
+      "targetText": null,
+      "targetLabel": null,
+      "key": null,
+      "timestamp": "2025-09-06T23:42:23.998Z",
+      "responseTime": 501.7999999523163
+    }
+  ],
+  "label": "buggy"
+}
